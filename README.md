@@ -24,8 +24,8 @@ resultado esperado: o resultado do sistema com desconto de 15-  285.0
 
 *Tipo de cliente 
 Inválido: qualquer outro texto
-exemplo de entrada: 300, "padeiro"
-resultado esperado
+exemplo de entrada: 300
+resultado esperado : erro eu acho KKKKKKKKKKKK
 
 
 
